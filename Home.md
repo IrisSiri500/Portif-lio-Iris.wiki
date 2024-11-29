@@ -1,8 +1,16 @@
-Moodboard=> https://www.canva.com/design/DAGXlKRy3-0/XZpY-x5z2PA69q8pzBMTBw/edit?utm_content=DAGXlKRy3-0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-
-[[Welcome to the Portif-lio-Iris wiki!](https://i.imgur.com/TrvrRcm.jpeg)](https://i.imgur.com/aSv57gS.jpeg) URL da imagem de fundo                                      
-
-Código que colocou o URL da imagem de fundo: <img src="https://i.imgur.com/aSv57gS.jpeg" alt="Prancheta 1 final como deve ficar" width="1920" height="4321">
-
-w3school => Era para ficar assim: https://www.w3schools.com/html/tryit.asp?filename=tryhtml_images_alt_chania    (masss, por algum motivo a imagem aqui não está indo e eu não sei mais oque fazer  :/
+* <div class="hero-image">: Parte da tela com a imagem de fundo.
+* background-image: Escolhe a imagem e adiciona um gradiente transparente.
+* background-size: cover: Faz a imagem cobrir toda a área.
+* <div class="hero-text">: Texto dentro da imagem.
+* position: absolute: Posiciona o texto sobre a imagem no lugar certo.
+* color: white: Faz o texto ficar branco.
  
+* <h1>Posts</h1>: Título da seção.
+* <div class="scroll-container">: Parte onde ficam as imagens.
+* overflow: auto: Faz aparecer uma barra para rolar as imagens.
+* white-space: nowrap: Mantém as imagens em linha reta, sem quebrar.
+* <img>: Cada imagem que aparece na galeria.
+
+* <div>: Organiza os links.
+* <a href>: Cada link clicável.
+* target="_blank": Faz abrir em outra aba.
