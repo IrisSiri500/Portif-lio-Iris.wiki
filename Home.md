@@ -4,13 +4,13 @@
 * <div class="hero-text">: Texto dentro da imagem.
 * position: absolute: Posiciona o texto sobre a imagem no lugar certo.
 * color: white: Faz o texto ficar branco.
- 
+ ------------------------------------------------------------------------
 * <h1>Posts</h1>: Título da seção.
 * <div class="scroll-container">: Parte onde ficam as imagens.
 * overflow: auto: Faz aparecer uma barra para rolar as imagens.
 * white-space: nowrap: Mantém as imagens em linha reta, sem quebrar.
 * <img>: Cada imagem que aparece na galeria.
-
+ ------------------------------------------------------------------------
 * <div>: Organiza os links.
 * <a href>: Cada link clicável.
 * target="_blank": Faz abrir em outra aba.
