@@ -1,3 +1,5 @@
+Moodboard: https://www.canva.com/design/DAGXlKRy3-0/XZpY-x5z2PA69q8pzBMTBw/edit?utm_content=DAGXlKRy3-0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 Imagem de Capa
 * <div class="hero-image">: Parte da tela com a imagem de fundo.
 * background-image: Escolhe a imagem e adiciona um gradiente transparente.
